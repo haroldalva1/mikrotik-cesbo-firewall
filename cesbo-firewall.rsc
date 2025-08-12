@@ -1,0 +1,16 @@
+/ip firewall address-list
+add address=app.cesbo.com list=CESBO
+add address=cdn.cesbo.com list=CESBO
+add address=als.cesbo.com list=CESBO
+add address=alta.cesbo.com list=CESBO
+add address=bg.cesbo.com list=CESBO
+add address=cesbo.com list=CESBO
+add address=help.cesbo.com list=CESBO
+add address=bot.cesbo.com list=CESBO
+add address=d0.cesbo.com list=CESBO
+add address=ls1.cesbo.com list=CESBO
+add address=ls2.cesbo.com list=CESBO
+add address=ls3.cesbo.com list=CESBO
+add address=ls4.cesbo.com list=CESBO
+add address=store.cesbo.com list=CESBO
+add address=support.cesbo.com list=CESBO
